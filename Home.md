@@ -22,6 +22,10 @@ In the sidebar, you will find different pages of the documentation.
 It works the same as any other menu or a list of links. You are welcome to click through it and get back here for further explanation.
 
 ### Revisions
+Revisions allow us to keep the history of any changes on the documentation page clearly and easy.
+This is especially important, when we get to the production / support stage of the project. 
+It allows us to always have an up-to-date reference point to discuss the requirements and how a given feature should work.
+
 On the top of each page, you will find the history of each page:
 - who edited it and when
 - revisions (this is a clickable link)
