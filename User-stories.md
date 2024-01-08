@@ -1,14 +1,16 @@
 # TH-EY demo features public project - User Stories
-
 ## Table of Contents
 - [1. User Authentication](#1-user-authentication)
 - [2. Users Management](#2-users-management)
 - [3. Projects Management](#3-projects-management)
 - [4. Payments Integration](#4-payments-integration)
+- [5. Hobbies Management](#5-hobbies-management)
+- [6. Profile Picture Management](#6-profile-picture-management)
+- [7. Lunch Management](#7-lunch-management)
 
 ## 1. User Authentication
-- **As a new user,** I want to sign up using my email address so that I can create a personal account on TaskMaster Pro.
-- **As a returning user,** I want to log in with my credentials to access my TaskMaster Pro account.
+- **As a new user,** I want to sign up using my email address so that I can create a personal account on TH-EY demo.
+- **As a returning user,** I want to log in with my credentials to access my TH-EY demo account.
 
 ## 2. Users Management
 - **As an admin,** I want to have full control over user and project management to maintain the integrity of the platform.
@@ -26,6 +28,15 @@
 - **As an admin,** I want to receive payments for services or subscriptions securely to ensure smooth financial operations.
 - **As a user,** I want to receive automated invoices for my payments to keep track of my expenses.
 
----
 
-*Note: These user stories are designed to guide the development of the TaskMaster Pro platform, focusing on usability, functionality, and user satisfaction.*
+## 5. Hobbies Management
+- **As a user,** I want to add and manage a list of my hobbies in my profile to share my interests with colleagues.
+- **As a user,** I want to view the hobbies of my teammates to find common interests and build better team relationships.
+
+## 6. Profile Picture Management
+- **As a user,** I want to upload a profile picture to personalize my account.
+- **As a user,** I want to change or remove my profile picture to keep my profile up-to-date.
+
+## 7. Lunch Management
+- **As a user,** I want to log and track my daily lunch choices to maintain a healthy diet.
+- **As a user,** I want to share my lunch plans with colleagues to coordinate group lunches or share meal ideas.
