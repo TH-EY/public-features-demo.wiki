@@ -1,7 +1,10 @@
-Maecenas et pretium justo. Proin volutpat ligula vitae tristique condimentum. In hac habitasse platea dictumst. Maecenas ut metus ut diam pharetra volutpat. Ut varius, ipsum eu fermentum luctus, augue ante volutpat tellus, pharetra eleifend turpis arcu nec quam. Ut nisl orci, facilisis quis leo quis, maximus pellentesque nisl. Praesent pulvinar diam massa, et euismod magna sagittis dictum. Integer ornare finibus venenatis. Maecenas vehicula vehicula interdum. Morbi tristique sem ligula, et hendrerit libero interdum eu. Duis sed dolor ullamcorper, finibus tortor ut, consequat lacus.
+# TH-EY demo features public project
 
-Phasellus quis urna maximus, ullamcorper arcu at, pellentesque quam. Morbi bibendum ipsum lectus, ut faucibus enim tristique id. In sit amet arcu a leo tincidunt vulputate. Duis sit amet tincidunt quam. Donec vel turpis ornare, accumsan ex quis, porta ligula. Suspendisse potenti. Quisque dui orci, aliquet vitae tincidunt at, vehicula eget mauris. Curabitur scelerisque libero ut posuere ultrices. Aliquam erat volutpat. Proin mattis, velit ut gravida porta, libero justo gravida magna, eu vestibulum arcu mi nec odio.
+This is a publicly available project, which purpose is to showcase different features, delivered by TH-EY by default.
 
-In hac habitasse platea dictumst. Curabitur bibendum mattis ante, sed consectetur ex ultricies luctus. Praesent vel eros sed augue malesuada semper. Fusce sollicitudin pharetra mi ut mattis. Proin condimentum elit tellus, sed tempus quam posuere ac. Aliquam nibh dolor, commodo eu dapibus id, rutrum vel est. Suspendisse dictum hendrerit purus, nec fermentum magna fermentum sed. Proin sagittis nisl est, sed faucibus arcu vehicula eu. Maecenas rutrum sagittis lorem eget tincidunt.
+The goal here is to preview how the documentation and description will look like.
+Furthermore, we would like to show you how the revisions work, so you can see how the changes to the documentation will be stored and how at any point can be verified.
 
-Curabitur id commodo dolor. Vivamus finibus dui eu dapibus laoreet. Sed a fermentum nibh. Maecenas at luctus nibh, in egestas leo. Maecenas molestie libero ac diam malesuada tristique. Fusce varius elit nec bibendum interdum. Nam mauris massa, pretium vel interdum id, condimentum a turpis. Mauris consequat, tellus ut tempus feugiat, nisi lorem eleifend ipsum, quis finibus lorem odio ut est. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce massa lectus, tempor sed facilisis nec, fringilla in mi. Mauris bibendum lacinia augue, non porttitor arcu iaculis non.
+You are welcome to browse through all the pages and GitHub features.
+
+In case of any problems, contact us directly at hello@th-ey.com, or have a look at the [GitHub wiki documentation](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
