@@ -1,4 +1,4 @@
-# TH-EY demo public features project - User Stories
+# TH-EY demo features public project - User Stories
 
 ## Table of Contents
 - [1. User Authentication](#1-user-authentication)
