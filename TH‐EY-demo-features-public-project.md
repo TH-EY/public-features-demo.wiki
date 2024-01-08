@@ -1,5 +1,3 @@
-# TH-EY demo features public project
-
 This is a publicly available project, which purpose is to showcase different features, delivered by TH-EY by default.
 
 The goal here is to preview how the documentation and description will look like.
